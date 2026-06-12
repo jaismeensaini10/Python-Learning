@@ -25,8 +25,21 @@ def greet_user2():
 
 #Exercise 3
 def calculate_age():
-    birth_year = input("Birth Year")
-    age = 2026 - int(birth_year)
+    birth_year = int(input("Birth Year:"))
+    age = 2026 - birth_year
     print(age)
     
-calculate_age()
+#calculate_age()
+
+#Exercise 4
+def weight_converter():
+    weight_lbs = float(input("Weight in lbs: "))
+    weight_kg = weight_lbs * 0.45
+    print("Weight in kg: " + str(weight_kg)) # we use str insted of string because str is a built in function in python that converts the value to string format
+#weight_converter()
+
+def weight_converter2():
+    weight_kg = float(input("Weight in kg: "))
+    weight_lbs = weight_kg / 0.45
+    print("Weight in lbs: " + str(weight_lbs)) # we use str insted of string because str is a built in function in python that converts the value to string format
+weight_converter2()
