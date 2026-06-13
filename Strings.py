@@ -24,3 +24,9 @@ last_name= "Kaur"
 message = f"{first_name} {last_name} is great" # The f in front of a string means formatted string literal (usually called an f-string).
 #It lets you put variables directly inside a string using {}.
 print(message) # this will print the formatted message
+
+# String methods
+name = "Jaismeen Kaur"
+print(len(name)) #this will print the length of the string which is 13
+
+
