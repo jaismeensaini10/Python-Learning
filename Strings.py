@@ -28,5 +28,13 @@ print(message) # this will print the formatted message
 # String methods
 name = "Jaismeen Kaur"
 print(len(name)) #this will print the length of the string which is 13
+print(name.upper()) # this will print the string in uppercase which is 'JAISMEEN KAUR'
+print(name.lower()) # this will print the string in lowercase which is 'jaismeen kaur'
+print(name.find('Kaur')) # this will print the index of the first occurrence of the substring 'Kaur' which is 9
+print(name.replace('Kaur', 'Singh')) # this will replace the substring 'Kaur' with 'Singh' and print the new string which is 'Jaismeen Singh' it is case sensitive if we try to replace 'kaur' with 'Singh' it will not work because of the case sensitivity
+print(name.split()) # this will split the string into a list of words which is ['Jaismeen', 'Kaur'] by default it splits by space but we can also specify the separator like name.split('a') which will split the string by 'a' and give us ['J', 'ismeen K', 'ur']
+print(name.strip()) # this will remove the leading and trailing whitespace from the string which is 'Jaismeen Kaur' in this case there is no leading or trailing whitespace so it will print the same string
+print(name.title()) # this will convert the first character of each word to uppercase and the rest to lowercase which is 'Jaismeen Kaur' in this case it will print the same string because the first character of each word is already uppercase and the rest are lowercase
+
 
 
