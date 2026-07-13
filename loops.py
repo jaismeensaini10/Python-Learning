@@ -74,5 +74,23 @@ for i in range(4):
     for j in range(3):
         print(f"i = {i}, j = {j}")
         # here first outer loop will start then inner loop and the inner will keep going until it finish once it's finish the outer loop will start again 
-           
-    
+
+    # example
+def count():
+    number = [2,4,8,12,16]
+    for x_count in number:
+        output = ''
+        for count in range(x_count):
+            output += 'x'
+        print(output)
+count()
+
+def count2():
+    number = [1,2,3,4,5]
+    for x_count in number:
+        output = ''
+        for count in range(x_count):
+            output += 'x'
+        print(output)
+count2()
+        
